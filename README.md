@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Muhammad Ibrahim 👋
 
-<!--
-**ibrahim879-boop/ibrahim879-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Computer Science Student | Python & Django Developer
 
-Here are some ideas to get you started:
+I'm currently pursuing a BS in Computer Science at UMT, Lahore, with a passion for software development, backend engineering, and web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- Python
+- Django
+- C++
+- SQL
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+### Projects
+
+- Resume Builder
+- IoT Smart Gate Access System
+- Horror Game
+- Guess the Number
+- Game Checker
+
+### Currently Learning
+
+- Django REST Framework
+- APIs
+- Backend Development
+
+### Connect With Me
+
+LinkedIn:
+https://linkedin.com/in/muhammad-ibrahim-080989412
